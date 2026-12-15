@@ -9,6 +9,7 @@
   <p>
     <a href="https://www.flowwall.ai/">Website</a> ·
     <a href="https://www.flowwall.ai/mcp">FlowWall MCP</a> ·
+    <a href="https://github.com/flowwallai/flowwall-mcp">Open-Source MCP &amp; Skills</a> ·
     <a href="https://www.flowwall.ai/developers">Developer API</a> ·
     <a href="https://www.flowwall.ai/detailx/4k-video-upscaler">DetailX 4K</a> ·
     <a href="https://www.flowwall.ai/seedance-pricing">Pricing Benchmarks</a> ·
@@ -57,6 +58,33 @@ https://www.flowwall.ai/api/mcp
   [Cursor / Windsurf / VS Code](https://www.flowwall.ai/mcp/cursor) ·
   [OpenClaw](https://www.flowwall.ai/mcp/openclaw) ·
   [Hermes Agent](https://www.flowwall.ai/mcp/hermes)
+
+---
+
+## Open-Source MCP &amp; Active Agent Skills
+
+The official open-source repository [**`flowwallai/flowwall-mcp`**](https://github.com/flowwallai/flowwall-mcp) publishes FlowWall's remote MCP registry manifests (**Official MCP Registry**, **Claude Code Plugin Marketplace**, **Glama**, **Smithery**, and **`agentskills.io`** / **`skills.sh`**) alongside six active, runtime-adaptive Agent Skills:
+
+- **Claude Code Plugin (MCP + Skills + Auto-Update)**:
+  ```text
+  /plugin marketplace add flowwallai/flowwall-mcp
+  /plugin install flowwall@flowwallai
+  ```
+- **`skills.sh` / GitHub CLI (Claude Code, Antigravity, Codex, Cursor, OpenClaw)**:
+  ```bash
+  npx skills add flowwallai/flowwall-mcp
+  # or
+  gh skill install flowwallai/flowwall-mcp
+  ```
+
+| Active Skill | Responsibility |
+| :--- | :--- |
+| [`flowwall-director-craft`](https://github.com/flowwallai/flowwall-mcp/blob/main/skills/flowwall-director-craft/SKILL.md) | Hook-first video direction, shared visual style/subject anchors, reference-aware incremental prompting, and task-state model routing |
+| [`flowwall-canvas-architect`](https://github.com/flowwallai/flowwall-mcp/blob/main/skills/flowwall-canvas-architect/SKILL.md) | Left-to-right canvas zoning, readable `text` prompt externalization, strict `@name` tokens, and 1-to-1 `llm` prompt-compiler workflows |
+| [`flowwall-asset-bridge`](https://github.com/flowwallai/flowwall-mcp/blob/main/skills/flowwall-asset-bridge/SKILL.md) | URL import, auth-free relay upload, proactive non-destructive local `ffprobe`/`ffmpeg` media prep, and `@name` source node wiring |
+| [`flowwall-audio-voice-studio`](https://github.com/flowwallai/flowwall-mcp/blob/main/skills/flowwall-audio-voice-studio/SKILL.md) | Three-way audio routing (`tts` vs. `music` vs. dialogue-required `audio_generation`), top-level `voice` binding, voice design &amp; compliant cloning |
+| [`flowwall-hybrid-finishing`](https://github.com/flowwallai/flowwall-mcp/blob/main/skills/flowwall-hybrid-finishing/SKILL.md) | Dual-track finishing: unattended cloud asset download + local FFmpeg assembly vs. 0-credit code animation, subtitles, DetailX 4K/60fps, and export |
+| [`flowwall-batch-factory`](https://github.com/flowwallai/flowwall-mcp/blob/main/skills/flowwall-batch-factory/SKILL.md) | Template solidification vs. explicit `share_prompts=False` lanes, pilot cost gates, chunked concurrency, and `batch-manifest.json` crash recovery |
 
 ---
 
