@@ -69,4 +69,5 @@ https://www.flowwall.ai/api/mcp
   [YouTube](https://www.youtube.com/@flowwallai) ·
   [Instagram](https://www.instagram.com/flowwallai/) ·
   [TikTok](https://www.tiktok.com/@flowwallai) ·
+  [Discord](https://discord.gg/qxdJY97khU) ·
   [Pinterest](https://www.pinterest.com/FlowWallAI/)
