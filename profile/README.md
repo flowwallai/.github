@@ -4,12 +4,14 @@
   </a>
 
   <h1>FlowWall AI</h1>
-  <p><strong>Visual AI Video Workflow Canvas · DetailX 4K/60fps Upscaling · Remote MCP Server &amp; Public API</strong></p>
+  <p><strong>Visual AI Video Workflow Canvas · DetailX 4K/60fps Upscaling · Remote MCP Server, CLI &amp; Public API</strong></p>
 
   <p>
     <a href="https://www.flowwall.ai/">Website</a> ·
     <a href="https://www.flowwall.ai/mcp">FlowWall MCP</a> ·
     <a href="https://github.com/flowwallai/flowwall-mcp">Open-Source MCP &amp; Skills</a> ·
+    <a href="https://www.flowwall.ai/cli">FlowWall CLI</a> ·
+    <a href="https://github.com/flowwallai/cli">@flowwall/cli</a> ·
     <a href="https://www.flowwall.ai/developers">Developer API</a> ·
     <a href="https://www.flowwall.ai/detailx/4k-video-upscaler">DetailX 4K</a> ·
     <a href="https://www.flowwall.ai/seedance-pricing">Pricing Benchmarks</a> ·
@@ -24,7 +26,7 @@
 
 **FlowWall AI** (also known as **FlowWall** and **FlowWallAI**, [flowwall.ai](https://www.flowwall.ai/)) is a visual AI content production platform and node-based workflow canvas built for end-to-end video creation. Instead of stitching together disconnected single-shot generators, FlowWall lets creators and AI agents chain multi-model image, video, speech, music, programmable code animation, cut-synced subtitles, DetailX 4K/60fps upscaling, and multi-track compositing inside a single reusable graph.
 
-Through the remote **FlowWall MCP** server (`https://www.flowwall.ai/api/mcp`) and unified **Public REST API** (`https://www.flowwall.ai/v1`), external coding and chat agents—including Claude, ChatGPT, Codex, Cursor, Antigravity, OpenClaw, and Hermes—can build workflows, reuse templates, estimate credit costs before running, and export production-ready video clips.
+Through the remote **FlowWall MCP** server (`https://www.flowwall.ai/api/mcp`), the official terminal client **FlowWall CLI** (`@flowwall/cli`), and unified **Public REST API** (`https://www.flowwall.ai/v1`), external coding and chat agents—including Claude, ChatGPT, Codex, Cursor, Antigravity, OpenClaw, and Hermes—can build workflows, reuse templates, estimate credit costs before running, and export production-ready video clips.
 
 ---
 
@@ -35,6 +37,7 @@ Through the remote **FlowWall MCP** server (`https://www.flowwall.ai/api/mcp`) a
 | **Flow Canvas &amp; Templates** | Node-based visual DAG connecting LLM prompts, image/video/audio models, partial node re-runs, and reusable workflow templates | [Explore Workflows](https://www.flowwall.ai/flows/discover) |
 | **DetailX 4K / 60fps Enhancement** | Temporal super-resolution &amp; motion-compensated frame interpolation (`DetailX Plus`, `DetailX Professional`, `DetailX Cinema`) integrated with video generation or standalone | [DetailX 4K Upscaler](https://www.flowwall.ai/detailx/4k-video-upscaler) · [Seedance Pricing](https://www.flowwall.ai/seedance-pricing) |
 | **FlowWall Remote MCP** | Streamable HTTP MCP server with OAuth 2.1 interactive login &amp; optional scoped Bearer keys for building, editing, and running canvases from AI agents | [MCP Overview](https://www.flowwall.ai/mcp) |
+| **FlowWall CLI (`@flowwall/cli`)** | Cross-platform terminal tool (`flowwall` / `fw`) for browser OAuth 2.1 login, 10-file signed relay uploads, `batch-manifest.json` resume, 0-credit Code Animations, FFmpeg finishing &amp; DetailX 4K | [CLI Guide](https://www.flowwall.ai/cli) · [GitHub](https://github.com/flowwallai/cli) |
 | **Public REST API** | OpenAI-compatible (`/v1/*`) and native multimodal (`/api/v1/*`) HTTP endpoints for chat/SSE, images, layer split, video, upscaling, TTS, and music | [Developer Console](https://www.flowwall.ai/developers) · [API Docs](https://www.flowwall.ai/doc/tutorial/api) |
 | **Code Animation &amp; Compositing** | Deterministic programmable motion graphics with direct text edits, transparent background export, cut-synced subtitles, and multi-track video editing | [Code Animation Guide](https://www.flowwall.ai/doc/tutorial/svg-animation-node) |
 | **Audio Studio &amp; Voice Library** | Multilingual text-to-speech, custom voice design, voice cloning, sound effects, and AI music generation | [Voice Library](https://www.flowwall.ai/audio/library) |
@@ -85,6 +88,21 @@ The official open-source repository [**`flowwallai/flowwall-mcp`**](https://gith
 | [`flowwall-audio-voice-studio`](https://github.com/flowwallai/flowwall-mcp/blob/main/skills/flowwall-audio-voice-studio/SKILL.md) | Three-way audio routing (`tts` vs. `music` vs. dialogue-required `audio_generation`), top-level `voice` binding, voice design &amp; compliant cloning |
 | [`flowwall-hybrid-finishing`](https://github.com/flowwallai/flowwall-mcp/blob/main/skills/flowwall-hybrid-finishing/SKILL.md) | Dual-track finishing: unattended cloud asset download + local FFmpeg assembly vs. 0-credit code animation, subtitles, DetailX 4K/60fps, and export |
 | [`flowwall-batch-factory`](https://github.com/flowwallai/flowwall-mcp/blob/main/skills/flowwall-batch-factory/SKILL.md) | Template solidification vs. explicit `share_prompts=False` lanes, pilot cost gates, chunked concurrency, and `batch-manifest.json` crash recovery |
+
+---
+
+## Official FlowWall CLI (`@flowwall/cli`)
+
+Install the standalone lightweight CLI ([`flowwallai/cli`](https://github.com/flowwallai/cli) · [Product Page](https://www.flowwall.ai/cli)) to bridge local asset directories, FFmpeg finishing, and FlowWall cloud workflows from any shell or Coding Agent:
+
+```bash
+npm install -g @flowwall/cli
+flowwall auth login
+flowwall status --json
+```
+
+- **Auth &amp; Storage**: Browser OAuth 2.1 + PKCE storing encrypted refresh tokens in OS keychain (`Windows DPAPI` / `macOS Keychain` / `Linux secret-tool`), or `FLOWWALL_API_KEY` (`fwk_...`) for headless CI.
+- **Full Workflow Coverage**: Flow Canvas &amp; templates, 10-file signed relay uploads + non-destructive `.flowwall-tmp/` FFmpeg prep, resumable `batch-manifest.json` batch runs, 0-credit Code Animations (`anim pull`/`push`/`patch`), Track A FFmpeg `finish`, DetailX 4K upscaling, and live `flowwall mcp call` passthrough.
 
 ---
 
