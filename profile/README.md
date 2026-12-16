@@ -11,7 +11,7 @@
     <a href="https://www.flowwall.ai/mcp">FlowWall MCP</a> ·
     <a href="https://github.com/flowwallai/flowwall-mcp">Open-Source MCP &amp; Skills</a> ·
     <a href="https://www.flowwall.ai/cli">FlowWall CLI</a> ·
-    <a href="https://github.com/flowwallai/cli">@flowwall/cli</a> ·
+    <a href="https://github.com/flowwallai/flowwall-cli">@flowwall/cli</a> ·
     <a href="https://www.flowwall.ai/developers">Developer API</a> ·
     <a href="https://www.flowwall.ai/detailx/4k-video-upscaler">DetailX 4K</a> ·
     <a href="https://www.flowwall.ai/seedance-pricing">Pricing Benchmarks</a> ·
@@ -37,7 +37,7 @@ Through the remote **FlowWall MCP** server (`https://www.flowwall.ai/api/mcp`), 
 | **Flow Canvas &amp; Templates** | Node-based visual DAG connecting LLM prompts, image/video/audio models, partial node re-runs, and reusable workflow templates | [Explore Workflows](https://www.flowwall.ai/flows/discover) |
 | **DetailX 4K / 60fps Enhancement** | Temporal super-resolution &amp; motion-compensated frame interpolation (`DetailX Plus`, `DetailX Professional`, `DetailX Cinema`) integrated with video generation or standalone | [DetailX 4K Upscaler](https://www.flowwall.ai/detailx/4k-video-upscaler) · [Seedance Pricing](https://www.flowwall.ai/seedance-pricing) |
 | **FlowWall Remote MCP** | Streamable HTTP MCP server with OAuth 2.1 interactive login &amp; optional scoped Bearer keys for building, editing, and running canvases from AI agents | [MCP Overview](https://www.flowwall.ai/mcp) |
-| **FlowWall CLI (`@flowwall/cli`)** | Cross-platform terminal tool (`flowwall` / `fw`) for browser OAuth 2.1 login, 10-file signed relay uploads, `batch-manifest.json` resume, 0-credit Code Animations, FFmpeg finishing &amp; DetailX 4K | [CLI Guide](https://www.flowwall.ai/cli) · [GitHub](https://github.com/flowwallai/cli) |
+| **FlowWall CLI (`@flowwall/cli`)** | Cross-platform terminal tool (`flowwall` / `fw`) for browser OAuth 2.1 login, 10-file signed relay uploads, `batch-manifest.json` resume, 0-credit Code Animations, FFmpeg finishing &amp; DetailX 4K | [CLI Guide](https://www.flowwall.ai/cli) · [GitHub](https://github.com/flowwallai/flowwall-cli) |
 | **Public REST API** | OpenAI-compatible (`/v1/*`) and native multimodal (`/api/v1/*`) HTTP endpoints for chat/SSE, images, layer split, video, upscaling, TTS, and music | [Developer Console](https://www.flowwall.ai/developers) · [API Docs](https://www.flowwall.ai/doc/tutorial/api) |
 | **Code Animation &amp; Compositing** | Deterministic programmable motion graphics with direct text edits, transparent background export, cut-synced subtitles, and multi-track video editing | [Code Animation Guide](https://www.flowwall.ai/doc/tutorial/svg-animation-node) |
 | **Audio Studio &amp; Voice Library** | Multilingual text-to-speech, custom voice design, voice cloning, sound effects, and AI music generation | [Voice Library](https://www.flowwall.ai/audio/library) |
@@ -93,7 +93,7 @@ The official open-source repository [**`flowwallai/flowwall-mcp`**](https://gith
 
 ## Official FlowWall CLI (`@flowwall/cli`)
 
-Install the standalone lightweight CLI ([`flowwallai/cli`](https://github.com/flowwallai/cli) · [Product Page](https://www.flowwall.ai/cli)) to bridge local asset directories, FFmpeg finishing, and FlowWall cloud workflows from any shell or Coding Agent:
+Install the standalone lightweight CLI ([`flowwallai/flowwall-cli`](https://github.com/flowwallai/flowwall-cli) · [Product Page](https://www.flowwall.ai/cli)) to bridge local asset directories, FFmpeg finishing, and FlowWall cloud workflows from any shell or Coding Agent:
 
 ```bash
 npm install -g @flowwall/cli
