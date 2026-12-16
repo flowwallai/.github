@@ -96,10 +96,12 @@ The official open-source repository [**`flowwallai/flowwall-mcp`**](https://gith
 Install the standalone lightweight CLI ([`flowwallai/flowwall-cli`](https://github.com/flowwallai/flowwall-cli) · [Product Page](https://www.flowwall.ai/cli)) to bridge local asset directories, FFmpeg finishing, and FlowWall cloud workflows from any shell or Coding Agent:
 
 ```bash
-npm install -g @flowwall/cli
+npm install -g github:flowwallai/flowwall-cli
 flowwall auth login
 flowwall status --json
 ```
+
+Prebuilt release tarballs and `SHA256SUMS.txt` are published directly on [GitHub Releases](https://github.com/flowwallai/flowwall-cli/releases).
 
 - **Auth &amp; Storage**: Browser OAuth 2.1 + PKCE storing encrypted refresh tokens in OS keychain (`Windows DPAPI` / `macOS Keychain` / `Linux secret-tool`), or `FLOWWALL_API_KEY` (`fwk_...`) for headless CI.
 - **Full Workflow Coverage**: Flow Canvas &amp; templates, 10-file signed relay uploads + non-destructive `.flowwall-tmp/` FFmpeg prep, resumable `batch-manifest.json` batch runs, 0-credit Code Animations (`anim pull`/`push`/`patch`), Track A FFmpeg `finish`, DetailX 4K upscaling, and live `flowwall mcp call` passthrough.
